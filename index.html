@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>геймпрокат | рабочее место</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div><h1>геймпрокат<span>.</span></h1><p>рабочее место оператора</p></div>
+    <nav aria-label="разделы страницы"><a href="#catalog">каталог</a><a href="#issue">оформление</a><a href="#report">отчёт</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="intro"><h2>выдача оборудования</h2><p>найдите экземпляры и оформите их на клиента</p></div>
+  <div class="layout">
+    <section id="catalog" class="panel">
+      <div class="section-head"><div><h2>каталог</h2><p>инвентарные номера и тарифы</p></div><span class="label" id="list-count">20 записей</span></div>
+      <div class="filters">
+        <label>поиск<input id="search" type="search" placeholder="название или номер"></label>
+        <label>статус<select id="status-filter"><option value="">все</option><option>свободен</option><option>на руках</option></select></label>
+        <button type="button" class="secondary" id="reset-filter">сбросить</button>
+      </div>
+      <div id="items" class="items"><label class="item ">
+  <input type="checkbox" name="unit" value="16" form="rental-form" >
+  <span><strong>Logitech G29</strong><small>gp-016 · аксессуар</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>700 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="17" form="rental-form" >
+  <span><strong>Thrustmaster T150</strong><small>gp-017 · аксессуар</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>550 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="18" form="rental-form" >
+  <span><strong>PlayStation VR2</strong><small>gp-018 · аксессуар</small></span>
+  <span class="item-right"><b class="badge busy">на руках</b><small>1100 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="19" form="rental-form" >
+  <span><strong>HyperX Cloud II</strong><small>gp-019 · аксессуар</small></span>
+  <span class="item-right"><b class="badge busy">на руках</b><small>200 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="20" form="rental-form" >
+  <span><strong>Meta Quest 3</strong><small>gp-020 · аксессуар</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>1000 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="9" form="rental-form" >
+  <span><strong>DualSense White</strong><small>gp-009 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>250 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="10" form="rental-form" >
+  <span><strong>DualSense Black</strong><small>gp-010 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>250 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="11" form="rental-form" >
+  <span><strong>Xbox Wireless Controller</strong><small>gp-011 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>220 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="12" form="rental-form" >
+  <span><strong>Nintendo Pro Controller</strong><small>gp-012 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>260 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="13" form="rental-form" >
+  <span><strong>8BitDo Ultimate</strong><small>gp-013 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>200 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="14" form="rental-form" >
+  <span><strong>Logitech F310</strong><small>gp-014 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>150 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="15" form="rental-form" >
+  <span><strong>Razer Wolverine</strong><small>gp-015 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>300 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="29" form="rental-form" >
+  <span><strong>DualSense White</strong><small>gp-029 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>250 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="30" form="rental-form" >
+  <span><strong>DualSense Black</strong><small>gp-030 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>250 ₽/сут.</small></span>
+</label>
+<label class="item selected">
+  <input type="checkbox" name="unit" value="31" form="rental-form" checked>
+  <span><strong>Xbox Wireless Controller</strong><small>gp-031 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>220 ₽/сут.</small></span>
+</label>
+<label class="item selected">
+  <input type="checkbox" name="unit" value="32" form="rental-form" checked>
+  <span><strong>Nintendo Pro Controller</strong><small>gp-032 · геймпад</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>260 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="1" form="rental-form" >
+  <span><strong>PlayStation 5</strong><small>gp-001 · консоль</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>900 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="2" form="rental-form" >
+  <span><strong>PlayStation 4</strong><small>gp-002 · консоль</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>450 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="3" form="rental-form" >
+  <span><strong>Xbox Series X</strong><small>gp-003 · консоль</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>850 ₽/сут.</small></span>
+</label>
+<label class="item ">
+  <input type="checkbox" name="unit" value="4" form="rental-form" >
+  <span><strong>Xbox Series S</strong><small>gp-004 · консоль</small></span>
+  <span class="item-right"><b class="badge free">свободен</b><small>500 ₽/сут.</small></span>
+</label>
+</div>
+    </section>
+    <section id="issue" class="panel form-panel">
+      <h2>новая выдача</h2><p>выберите экземпляры в каталоге</p>
+      <form id="rental-form">
+        <label>клиент<select id="client" required><option value="">выберите клиента</option><option value="1">Антон Жуков (№ 1)</option>
+<option value="2">Мария Волкова (№ 2)</option>
+<option value="3">Иван Беляев (№ 3)</option>
+<option value="4">Вера Соколова (№ 4)</option>
+<option value="5">Алексей Орлов (№ 5)</option>
+<option value="6">Нина Котова (№ 6)</option>
+<option value="7">Артём Романов (№ 7)</option>
+<option value="8">Ольга Егорова (№ 8)</option>
+<option value="9">Павел Морозов (№ 9)</option>
+<option value="10">Дарья Лебедева (№ 10)</option>
+<option value="11">Денис Климов (№ 11)</option>
+<option value="12">Ирина Лукина (№ 12)</option>
+<option value="13">Максим Фомин (№ 13)</option>
+<option value="14">Яна Попова (№ 14)</option>
+<option value="15">Сергей Белов (№ 15)</option>
+<option value="16">Анна Дроздова (№ 16)</option>
+<option value="17">Кирилл Титов (№ 17)</option>
+<option value="18">Елена Зайцева (№ 18)</option>
+<option value="19">Глеб Козлов (№ 19)</option>
+<option value="20">Полина Сафонова (№ 20)</option></select></label>
+        <label>сотрудник<select id="employee" required><option value="">выберите сотрудника</option><option value="1">Илья Смирнов (№ 1)</option>
+<option value="2">Алина Сидорова (№ 2)</option>
+<option value="3">Саша Кравцов (№ 3)</option>
+<option value="4">Софья Миронова (№ 4)</option>
+<option value="5">Роман Новиков (№ 5)</option>
+<option value="6">Михаил Громов (№ 6)</option>
+<option value="7">Юлия Соловьёва (№ 7)</option>
+<option value="8">Пётр Власов (№ 8)</option>
+<option value="9">Лиза Мельникова (№ 9)</option>
+<option value="10">Егор Назаров (№ 10)</option>
+<option value="11">Ксения Павлова (№ 11)</option>
+<option value="12">Виктор Буров (№ 12)</option>
+<option value="13">Милана Антонова (№ 13)</option>
+<option value="14">Марк Степанов (№ 14)</option>
+<option value="15">Наталья Зорина (№ 15)</option>
+<option value="16">Андрей Денисов (№ 16)</option>
+<option value="17">Тамара Петрова (№ 17)</option>
+<option value="18">Влад Чернов (№ 18)</option>
+<option value="19">Ася Фёдорова (№ 19)</option>
+<option value="20">Олег Тихонов (№ 20)</option></select></label>
+        <label>выдача<input id="issued" type="datetime-local" value="2026-12-02T10:00" required></label>
+        <label>срок возврата<input id="due" type="datetime-local" value="2026-12-04T10:00" required></label>
+        <div class="selected-box"><strong>выбраны экземпляры</strong><p id="chosen">gp-031, gp-032</p></div>
+        <button id="submit" class="primary" type="submit" disabled>оформить выдачу</button>
+        <div id="message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </div>
+  <section id="report" class="panel report">
+    <div class="section-head"><div><h2>выдачи за ноябрь 2026</h2><p>01.11 - 30.11, от 3 выдач на сотрудника</p></div><span class="label">история</span></div>
+    <table><thead><tr><th>сотрудник</th><th>выдачи, шт.</th></tr></thead><tbody><tr><td>Илья Смирнов</td><td>7</td></tr><tr><td>Алина Сидорова</td><td>5</td></tr><tr><td>Саша Кравцов</td><td>3</td></tr></tbody></table>
+  </section>
+</main>
+<footer class="wrap">геймпрокат · учебный проект</footer>
+  <script src="app.js"></script>
+</body>
+</html>
