@@ -53,3 +53,66 @@
 ## нормализация
 
 если хранить название и категорию консоли в каждой строке выдачи, при изменении модели пришлось бы обновлять много записей. вынесены модели и экземпляры в отдельные таблицы, а состав выдачи хранится в rental_items. имя клиента тоже не дублируется в каждой выдаче. rate в rental_items не является копией текущего тарифа: это история цены конкретной операции.
+
+## er-диаграмма
+
+```mermaid
+erDiagram
+    models ||--o{ units : has
+    clients ||--o{ rentals : orders
+    employees ||--o{ rentals : creates
+    rentals ||--|{ rental_items : includes
+    units ||--o{ rental_items : rented
+    models {
+        integer id PK
+        varchar name UK
+        varchar category
+        numeric daily_rate
+    }
+    units {
+        integer id PK
+        integer model_id FK
+        varchar inventory_code UK
+    }
+    clients {
+        integer id PK
+        varchar full_name
+        varchar email UK
+    }
+    employees {
+        integer id PK
+        varchar full_name
+        varchar code UK
+    }
+    rentals {
+        integer id PK
+        integer client_id FK
+        integer employee_id FK
+        timestamp issued_at
+        timestamp due_at
+    }
+    rental_items {
+        integer id PK
+        integer rental_id FK
+        integer unit_id FK
+        numeric rate
+        timestamp returned_at
+    }
+```
+
+## запуск базы
+
+создать пустую базу `game_rental` в postgresql, затем выполнить schema.sql и seed.sql в указанном порядке. данные сделаны для проверки запросов и не содержат реальной информации.
+
+в psql из папки проекта:
+
+```sh
+createdb game_rental
+psql -d game_rental -v ON_ERROR_STOP=1 -f schema.sql
+psql -d game_rental -v ON_ERROR_STOP=1 -f seed.sql
+psql -d game_rental -f check_schema.sql
+```
+
+check_schema.sql содержит две намеренно ошибочные команды. их нужно выполнять по отдельности, в режиме autocommit. сохранённый результат находится в check_schema.txt.
+
+фактический вывод postgresql 17.12: check_schema_native.txt.
