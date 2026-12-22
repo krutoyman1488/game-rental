@@ -1,0 +1,29 @@
+
+PostgreSQL stand-alone backend 17.12
+backend> 	 1: id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+backend> backend> backend> backend> backend> 	 1: id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: id = "101"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id = "31"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: id = "101"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id = "32"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+backend> 	 1: id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+backend> backend> backend> 	 1: id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: id = "102"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+backend> ERROR:  insert or update on table "rental_items" violates foreign key constraint "rental_items_unit_id_fkey"
+DETAIL:  Key (unit_id)=(99999) is not present in table "units".
+STATEMENT:    insert into rental_items(rental_id,unit_id,rate) values (102,99999,500);
+	
+backend> backend> 	 1: id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----

@@ -1,0 +1,54 @@
+PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+
+select r.id,ri.unit_id from rentals r left join rental_items ri on ri.rental_id=r.id
+where r.id=101;
+(0 строк)
+
+begin;
+(0 строк)
+
+insert into rentals(id,client_id,employee_id,issued_at,due_at)
+values (101,20,1,'2026-12-02 10:00','2026-12-04 10:00');
+(0 строк)
+
+insert into rental_items(rental_id,unit_id,rate)
+select 101,u.id,m.daily_rate from units u join models m on m.id=u.model_id
+where u.id in (31,32);
+(0 строк)
+
+commit;
+(0 строк)
+
+select r.id,ri.unit_id from rentals r left join rental_items ri on ri.rental_id=r.id
+where r.id=101 order by ri.unit_id;
+id | unit_id
+101 | 31
+101 | 32
+(2 строк)
+
+select r.id,ri.unit_id from rentals r left join rental_items ri on ri.rental_id=r.id
+where r.id=102;
+(0 строк)
+
+begin;
+(0 строк)
+
+insert into rentals(id,client_id,employee_id,issued_at,due_at)
+values (102,3,2,'2026-12-02 10:00','2026-12-04 10:00');
+(0 строк)
+
+select r.id,ri.unit_id from rentals r left join rental_items ri on ri.rental_id=r.id
+where r.id=102;
+id | unit_id
+102 | NULL
+(1 строк)
+
+ERROR 23503: insert or update on table "rental_items" violates foreign key constraint "rental_items_unit_id_fkey"
+Key (unit_id)=(99999) is not present in table "units".
+
+rollback;
+(0 строк)
+
+select r.id,ri.unit_id from rentals r left join rental_items ri on ri.rental_id=r.id
+where r.id=102;
+(0 строк)

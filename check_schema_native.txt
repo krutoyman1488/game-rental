@@ -1,0 +1,42 @@
+
+PostgreSQL stand-alone backend 17.12
+backend> 	 1: version	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+	 1: version = "PostgreSQL 17.12 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0, 64-bit"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: table_name	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2: count	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1:  = "models"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2:  = "20"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1:  = "units"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2:  = "32"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1:  = "clients"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2:  = "20"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1:  = "employees"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2:  = "20"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1:  = "rentals"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2:  = "24"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1:  = "rental_items"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 2:  = "30"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> 	 1: id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: full_name	(typeid = 1043, len = -1, typmod = 104, byval = f)
+	 3: email	(typeid = 1043, len = -1, typmod = 124, byval = f)
+	----
+	 1: id = "20"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: full_name = "Полина Сафонова"	(typeid = 1043, len = -1, typmod = 104, byval = f)
+	----
+backend> ERROR:  new row for relation "models" violates check constraint "models_daily_rate_check"
+DETAIL:  Failing row contains (21, test, консоль, -1.00).
+STATEMENT:     insert into models(name,category,daily_rate) values ('test','консоль',-1);
+	
+backend> ERROR:  insert or update on table "units" violates foreign key constraint "units_model_id_fkey"
+DETAIL:  Key (model_id)=(99999) is not present in table "models".
+STATEMENT:     insert into units(model_id,inventory_code) values (99999,'test');
+	
