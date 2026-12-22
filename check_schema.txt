@@ -1,0 +1,20 @@
+PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+
+table_name | count
+models | 20
+units | 32
+clients | 20
+employees | 20
+rentals | 24
+rental_items | 30
+(6 строк)
+
+id | full_name | email
+20 | Полина Сафонова | NULL
+(1 строк)
+
+ERROR 23514: new row for relation "models" violates check constraint "models_daily_rate_check"
+Failing row contains (21, test, консоль, -1.00).
+
+ERROR 23503: insert or update on table "units" violates foreign key constraint "units_model_id_fkey"
+Key (model_id)=(99999) is not present in table "models".
