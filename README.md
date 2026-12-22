@@ -115,4 +115,21 @@ psql -d game_rental -f check_schema.sql
 
 check_schema.sql содержит две намеренно ошибочные команды. их нужно выполнять по отдельности, в режиме autocommit. сохранённый результат находится в check_schema.txt.
 
-фактический вывод postgresql 17.12: check_schema_native.txt.
+проверки выполнены также на postgresql 17.12, в папке приложены журналы check_schema_native.txt и другие check_*_native.txt. файлы check_*.txt без суффикса native содержат читаемую сводку из отдельного запуска PostgreSQL в PGlite.
+
+## дальнейшие части
+
+| дз | файл |
+| --- | --- |
+| 1 | readme.md |
+| 2 | schema.sql, seed.sql, check_schema.sql |
+| 3 | queries.sql |
+| 4 | reports.sql |
+| 5 | transactions.sql |
+| 6 | csv_check.sql, csv_check.md, index_check.sql, report.csv |
+| 7 | index.html, style.css |
+| 8 | app.js, index.html |
+
+для работы со страницей открыть index.html в браузере. сервер и подключение к базе для демонстрации javascript не требуются. массивы взяты из seed.sql, изменения живут в памяти до перезагрузки. отчёт за ноябрь фиксированный.
+
+проверки отдельных частей выполнять на исходных данных после schema.sql и seed.sql. для проверки индекса использовать отдельную копию базы, чтобы дополнительные записи не смешивались с основной демонстрацией.
