@@ -1,0 +1,374 @@
+
+PostgreSQL stand-alone backend 17.12
+backend> 	 1: month	(typeid = 1082, len = 4, typmod = -1, byval = t)
+	 2: employee_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 3: full_name	(typeid = 1043, len = -1, typmod = 104, byval = f)
+	 4: rentals_count	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: month = "2026-11-01"	(typeid = 1082, len = 4, typmod = -1, byval = t)
+	 2: employee_id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 3: full_name = "Илья Смирнов"	(typeid = 1043, len = -1, typmod = 104, byval = f)
+	 4: rentals_count = "7"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: month = "2026-11-01"	(typeid = 1082, len = 4, typmod = -1, byval = t)
+	 2: employee_id = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 3: full_name = "Алина Сидорова"	(typeid = 1043, len = -1, typmod = 104, byval = f)
+	 4: rentals_count = "5"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: month = "2026-11-01"	(typeid = 1082, len = 4, typmod = -1, byval = t)
+	 2: employee_id = "3"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 3: full_name = "Саша Кравцов"	(typeid = 1043, len = -1, typmod = 104, byval = f)
+	 4: rentals_count = "3"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> 	 1: rental_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 3: due_at	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 4: returned_at	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 5: late_days	(typeid = 1700, len = -1, typmod = -1, byval = f)
+	----
+	 1: rental_id = "17"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id = "17"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 3: due_at = "2026-11-19 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 4: returned_at = "2026-11-27 12:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 5: late_days = "6.58"	(typeid = 1700, len = -1, typmod = -1, byval = f)
+	----
+	 1: rental_id = "18"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id = "18"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 3: due_at = "2026-11-20 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 5: late_days = "5.58"	(typeid = 1700, len = -1, typmod = -1, byval = f)
+	----
+	 1: rental_id = "19"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: unit_id = "19"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 3: due_at = "2026-11-21 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 5: late_days = "4.58"	(typeid = 1700, len = -1, typmod = -1, byval = f)
+	----
+backend> 	 1: event_at	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-01 00:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-01 00:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "25"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-02 00:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-02 00:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "25"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-02 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-02 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "26"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-03 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-03 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "26"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-03 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "3"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "3"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-03 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "27"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "3"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-04 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "3"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "3"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-04 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "27"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "3"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-04 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "4"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "4"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-04 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "28"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "4"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-05 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "4"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "4"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-05 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "28"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "4"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-05 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "5"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "5"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-05 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "29"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "5"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-06 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "5"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "5"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-06 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "29"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "5"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-06 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "6"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "6"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-06 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "30"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "6"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-07 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "6"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "6"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-07 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "30"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "6"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-07 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "7"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "7"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-08 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "7"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "7"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-08 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "8"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "8"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-09 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "8"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "8"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-09 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "9"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "9"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-10 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "9"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "9"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-10 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "10"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "10"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-11 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "10"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "10"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-11 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "11"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "11"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-12 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "11"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "11"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-12 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "12"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "12"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-13 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "12"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "12"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-13 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "13"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "13"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-14 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "13"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "13"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-14 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "14"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "14"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-15 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "14"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "14"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-15 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "15"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "15"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-16 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "15"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "15"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-16 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "16"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "16"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-17 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "16"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "16"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-17 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "17"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "17"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-18 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "18"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "18"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-19 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "19"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "19"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-20 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "20"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "20"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-21 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "21"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "21"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-22 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "22"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "22"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-23 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "20"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "20"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-23 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "23"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "23"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-11-27 12:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "возврат"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "17"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "17"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+	 1: event_at = "2026-12-01 00:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 2: event_type = "выдача"	(typeid = 25, len = -1, typmod = -1, byval = f)
+	 3: unit_id = "24"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 4: rental_id = "24"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	----
+backend> 	 1: id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: issued_at	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	----
+	 1: id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: issued_at = "2026-11-01 00:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	----
+	 1: id = "24"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: issued_at = "2026-12-01 00:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	----
+backend> 	 1: employee_id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "1"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "7"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "2"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "5"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "3"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "3"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "4"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "1"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "5"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "1"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "6"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "1"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "7"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "1"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "8"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "1"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "9"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "1"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "10"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "1"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+	 1: employee_id = "11"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: count = "1"	(typeid = 20, len = 8, typmod = -1, byval = t)
+	----
+backend> 	 1: id	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: due_at	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 3: returned_at	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 4: late	(typeid = 1186, len = 16, typmod = -1, byval = f)
+	----
+	 1: id = "17"	(typeid = 23, len = 4, typmod = -1, byval = t)
+	 2: due_at = "2026-11-19 10:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 3: returned_at = "2026-11-27 12:00:00"	(typeid = 1114, len = 8, typmod = -1, byval = t)
+	 4: late = "6 days 14:00:00"	(typeid = 1186, len = 16, typmod = -1, byval = f)
+	----
